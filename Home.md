@@ -58,6 +58,8 @@ gedit .repo/local_manifests/local_manifests.xml
 
 [ビルド]
 
+make clean
+
 repo sync -j8 --force-sync
 
 . build/envsetup.sh
