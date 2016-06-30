@@ -48,6 +48,12 @@ repo init -u https://github.com/ResurrectionRemix/platform_manifest.git -b marsh
 
 repo sync -j8
 
+[Setting Up CCache]
+
+echo "export USE_CCACHE=1" >> ~/.bashrc
+
+~/RR/prebuilts/misc/linux-x86/ccache/ccache -M 50G
+
 [ローカルマニフェスト]
 
 mkdir .repo/local_manifests
