@@ -77,4 +77,5 @@ brunch kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
  ./build_twrp.sh kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
 
 [device]
+
 RECOVERY_VARIANT := twrp
