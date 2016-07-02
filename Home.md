@@ -52,7 +52,7 @@ repo sync -j8
 
 echo "export USE_CCACHE=1" >> ~/.bashrc
 
-~/RR/prebuilts/misc/linux-x86/ccache/ccache -M 50G
+prebuilts/misc/linux-x86/ccache/ccache -M 50G
 
 [ローカルマニフェスト]
 
@@ -72,9 +72,9 @@ repo sync -j8 --force-sync
 
 brunch kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
 
- ./build.sh kltedcm
+ ./build.sh kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
 
- ./build_twrp.sh kltedcm
+ ./build_twrp.sh kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
 
 
 
