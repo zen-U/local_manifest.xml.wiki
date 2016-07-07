@@ -1,14 +1,20 @@
 コマンド
 
-sudo apt-get update
+
 
 [GITインストール]
+
+sudo apt-add-repository ppa:git-core/ppa
+
+sudo apt-get update
 
 sudo apt-get install git
 
 git config --global user.name "android"
 
 git config --global user.email "android"
+
+git version
 
 [パッケージインストール]
 
@@ -46,7 +52,7 @@ cd rr
 
 repo init -u https://github.com/ResurrectionRemix/platform_manifest.git -b marshmallow
 
-repo sync -j8
+repo sync -j8 -f --force-sync --no-clone-bundle
 
 [Setting Up CCache]
 
