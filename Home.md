@@ -54,12 +54,6 @@ repo init -u https://github.com/ResurrectionRemix/platform_manifest.git -b marsh
 
 repo sync -j8 -f --force-sync --no-clone-bundle
 
-[Setting Up CCache]
-
-echo "export USE_CCACHE=1" >> ~/.bashrc
-
-prebuilts/misc/linux-x86/ccache/ccache -M 50G
-
 [ローカルマニフェスト]
 
 mkdir .repo/local_manifests
@@ -82,6 +76,14 @@ brunch kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
 
  ./build_twrp.sh kltedcm 2>&1 | tee rr_$(date '+%Y%m%d_%H-%M-%S').log
 
+[Setting Up CCache]
+
+echo "export USE_CCACHE=1" >> ~/.bashrc
+
+prebuilts/misc/linux-x86/ccache/ccache -M 50G
+
 [device]
+
+BoardConfig.mk
 
 RECOVERY_VARIANT := twrp
